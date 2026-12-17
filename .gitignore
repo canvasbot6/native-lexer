@@ -1,0 +1,4 @@
+# native-lexer (canvasbot6) local ignores
+target/
+.env.local
+tmp/
